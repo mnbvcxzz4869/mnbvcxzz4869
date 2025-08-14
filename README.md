@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hiii, I'm Kisu 👋
 
-<!--
-**mnbvcxzz4869/mnbvcxzz4869** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student currently diving into React development.
 
-Here are some ideas to get you started:
+I have experience in UI/UX design and mobile application development using Flutter. My passion lies in creating great user experiences and I have a strong interest in game development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Github Statistic
+<p align="left">
+<a href="https://github.com/dimasmds">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mnbvcxzz4869&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mnbvcxzz4869&layout=compact&langs_count=8&theme=algolia"/>
+</a>
+</p>
